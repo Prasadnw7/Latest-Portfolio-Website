@@ -143,7 +143,6 @@ export const projects = [
     image: "/projects/cashTrail.png",
     tags: ["React.js", "React Router", "JavaScript", "Firebase", "CSS"],
     demoUrl: "https://expense-tracker-dbf11.web.app",
-    githubUrl: "hhttps://github.com/Prasadnw7?tab=repositories",
   },
   {
     id: 4,
@@ -153,7 +152,7 @@ export const projects = [
     image: "/projects/explorer.png",
     tags: ["React.js", "React Router", "TypeScript", "Tailwind CSS"],
     demoUrl: "https://country-explorer-tau-seven.vercel.app",
-    githubUrl: "https://github.com/Prasadnw7?tab=repositories",
+    githubUrl: "https://github.com/Prasadnw7/Country-Explorer",
   },
   {
     id: 5,

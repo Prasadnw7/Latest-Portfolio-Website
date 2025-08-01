@@ -64,7 +64,7 @@ function NavBar() {
                             <FaLinkedin size={22} />
                         </a>
                         <a
-                            href="https://github.com/Prasadnw7?tab=repositories"
+                            href="https://github.com/Prasadnw7/Latest-Portfolio-Website"
                             target="_blank"
                             className="text-foreground hover:text-primary transition-colors duration-300">
                             <FaGithub size={22} />
@@ -113,7 +113,7 @@ function NavBar() {
                             <FaLinkedin size={24} />
                         </a>
                         <a
-                            href="https://github.com/Prasadnw7?tab=repositories"
+                            href="https://github.com/Prasadnw7/Latest-Portfolio-Website"
                             target="_blank"
                             className="text-foreground hover:text-primary transition-colors duration-300">
                             <FaGithub size={24} />
