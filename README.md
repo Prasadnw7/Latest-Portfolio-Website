@@ -1,12 +1,50 @@
-# React + Vite
+# 🚀 Prabhuprasad Wattamwar – Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/Frontend-React.js-blue?style=flat-square&logo=react)  
+🎨 A sleek, modern, and fully responsive developer portfolio built using **React**, **Vite**, and **Tailwind CSS** to showcase my work, skills, and career as a Frontend Developer.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📍 About Me
 
-## Expanding the ESLint configuration
+Hi, I'm **Prabhuprasad Wattamwar**, a passionate 👨‍💻 Frontend Developer based in Pune, India, with over **4 years of experience** building scalable and accessible web applications using **React.js**, **JavaScript**, and modern frontend tools.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+With every project, I focus on clean code, responsive design, performance, and solving real-world problems through intuitive user interfaces.  
+
+🔗 [LinkedIn](https://www.linkedin.com/in/prabhuprasad-wattamwar-linkdin-profile/)  
+📧 prasad.wattamwar451@gmail.com
+
+---
+
+## 🌐 Live Demo
+
+👉 [View Live Portfolio](https://your-netlify-or-github-link.netlify.app)
+
+---
+
+## ✨ Features
+
+- 💼 Professional “About Me”, Resume, Skills, Projects, and Contact sections
+- ⚙️ Fully responsive and mobile-friendly
+- 🌙 Dark/Light Mode toggle
+- 🖼️ Interactive skill icons with hover effects
+- 🔗 External resume download link
+- ⚛️ Modern SPA using React + Vite
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Used For |
+|------------|----------|
+| ⚛️ React    | Frontend UI |
+| ⚡ Vite     | Fast dev server and build |
+| 🎨 Tailwind CSS | Styling |
+| 🔄 React Router | Routing |
+| 🌙 Dark Mode | Theme toggling |
+| ☁️ Netlify  | Deployment |
+
+---
+
+## 🧩 Folder Structure
+
